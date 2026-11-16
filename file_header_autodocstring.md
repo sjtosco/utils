@@ -29,8 +29,8 @@ Crear User Snippet con nombre "fileheaders"
         "prefix": "header-eula",
         "description": "Inserta encabezado de software propietario",
         "body": [
-            "$LINE_COMMENT $WORKSPACE_NAME",
-            "$LINE_COMMENT Copyright (c) $CURRENT_YEAR ${1:Ing. SJTosco}. Todos los derechos reservados.",
+            "$LINE_COMMENT $WORKSPACE_NAME - ${1:_Breve_descripción_del_programa_}",
+            "$LINE_COMMENT Copyright (c) $CURRENT_YEAR ${2:Ing. SJTosco}. Todos los derechos reservados.",
             "$LINE_COMMENT Software propietario y confidencial. Prohibida su copia, modificación o distribución.",
             "$0"
         ]
@@ -39,8 +39,8 @@ Crear User Snippet con nombre "fileheaders"
         "prefix": "header-gplv3-full",
         "description": "Encabezado completo estándar recomendado por la FSF para GPLv3",
         "body": [
-            "$LINE_COMMENT $WORKSPACE_NAME - Breve descripción del programa",
-            "$LINE_COMMENT Copyright (C) $CURRENT_YEAR ${1:Ing. SJTosco}",
+            "$LINE_COMMENT $WORKSPACE_NAME - ${1:_Breve_descripción_del_programa_}",
+            "$LINE_COMMENT Copyright (C) $CURRENT_YEAR ${2:Ing. SJTosco}",
             "$LINE_COMMENT",
             "$LINE_COMMENT This program is free software: you can redistribute it and/or modify",
             "$LINE_COMMENT it under the terms of the GNU General Public License as published by",
